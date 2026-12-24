@@ -1,4 +1,4 @@
-# adaptix-client
+# adaptix-headless-client
 
 Standalone headless Python client, agent-friendly CLI, and Claude skills for
 [Adaptix C2](https://github.com/Adaptix-Framework/AdaptixC2) v2 teamservers.
